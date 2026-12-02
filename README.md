@@ -132,7 +132,6 @@ Else1@{ label: string = string + "  "}
 Pros1@{ label: bintang = ""}
 Pros2@{ label: bintang = bintang + "* "}
 Pros3@{ label: string = ""}
-Pros4@{ label: spasi = spasi + "* "}
 
 Outp1@{ shape: lean-r, label: bintang }
 Outp2@{ shape: lean-r, label: string }
